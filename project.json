@@ -1,0 +1,12 @@
+{
+  "userId": "u_5da8dfd6cca4e6fd",
+  "projectId": "kaveesha-738a9101",
+  "name": "kaveesha",
+  "board": {
+    "fqbn": "esp32:esp32:esp32s3"
+  },
+  "selections": null,
+  "serial": null,
+  "createdAt": "2026-12-18T03:33:12.456Z",
+  "updatedAt": "2026-12-18T03:33:12.456Z"
+}
